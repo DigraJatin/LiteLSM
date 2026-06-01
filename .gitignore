@@ -1,0 +1,21 @@
+# Build output
+build/
+out/
+cmake-build-*/
+
+# Demo / test data directories produced at runtime
+litelsm_demo_data/
+*.sst
+wal.log
+MANIFEST
+MANIFEST.tmp
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+
+# OS
+Thumbs.db
+.DS_Store
